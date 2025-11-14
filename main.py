@@ -16,3 +16,4 @@ if __name__ == "__main__":
     add_item(my_list, "banana")
     remove_item(my_list, "apple")
     show_list(my_list)
+a=1
