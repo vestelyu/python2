@@ -18,3 +18,4 @@ if __name__ == "__main__":
     show_list(my_list)
 a=1
 b=2
+c=3
