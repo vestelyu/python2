@@ -17,3 +17,4 @@ if __name__ == "__main__":
     remove_item(my_list, "apple")
     show_list(my_list)
 a=1
+b=2
